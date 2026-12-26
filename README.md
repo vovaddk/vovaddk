@@ -84,7 +84,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-projects-dark.svg"><img src="images/h-projects-light.svg" alt="Projects"></picture></h3>
 
-All seven projects below are tested automatically on each push.
+All ten projects below are tested automatically on each push.
 
 <table>
 <tr>
@@ -97,13 +97,36 @@ All seven projects below are tested automatically on each push.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/vovaddk/parcelpoint"><picture><source media="(prefers-color-scheme: dark)" srcset="images/parcelpoint-dark.png"><img src="images/parcelpoint-light.png" width="100%" alt="Parcelpoint"></picture></a><br>Nova Poshta delivery for WooCommerce, tested against a stand-in API so far.
+
+`PHP` `WooCommerce` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/quizwright"><picture><source media="(prefers-color-scheme: dark)" srcset="images/quizwright-dark.png"><img src="images/quizwright-light.png" width="100%" alt="quizwright"></picture></a><br>Visual builder for quizzes and forms you can embed on any site.
+
+`React` `TypeScript` `Web Components`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/citewell"><picture><source media="(prefers-color-scheme: dark)" srcset="images/citewell-dark.png"><img src="images/citewell-light.png" width="100%" alt="citewell"></picture></a><br>Answers questions about your documents and checks every quote.
+
+`Python` `FastAPI` `PostgreSQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/vovaddk/n8n-lead-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="images/n8n-lead-triage-dark.png"><img src="images/n8n-lead-triage-light.png" width="100%" alt="n8n-lead-triage"></picture></a><br>Sorts website leads with Claude and drafts a reply for the manager.
 
 `n8n` `Claude API` `PostgreSQL`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/tabby"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tabby-dark.png"><img src="images/tabby-light.png" width="100%" alt="Tabby"></picture></a><br>Splits group expenses, exact to the cent.
@@ -111,6 +134,8 @@ All seven projects below are tested automatically on each push.
 `Next.js` `TypeScript` `SQLite`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/recall"><picture><source media="(prefers-color-scheme: dark)" srcset="images/recall-dark.png"><img src="images/recall-light.png" width="100%" alt="Recall"></picture></a><br>Notes with semantic search that runs in your browser. [Try it](https://vovaddk.github.io/recall/)
@@ -118,8 +143,6 @@ All seven projects below are tested automatically on each push.
 `React` `TypeScript`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/flightbox"><picture><source media="(prefers-color-scheme: dark)" srcset="images/flightbox-dark.png"><img src="images/flightbox-light.png" width="100%" alt="flightbox"></picture></a><br>Reads drone flight logs and tells the crew what to inspect.
@@ -127,6 +150,8 @@ All seven projects below are tested automatically on each push.
 `Python` `ArduPilot` `PX4`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/battnode"><picture><source media="(prefers-color-scheme: dark)" srcset="images/battnode-dark.png"><img src="images/battnode-light.png" width="100%" alt="battnode"></picture></a><br>Battery monitor for drones, tested in the simulator so far.
@@ -134,8 +159,6 @@ All seven projects below are tested automatically on each push.
 `ESP32` `C++` `Lua`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/stockroom-wms"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stockroom-wms-dark.png"><img src="images/stockroom-wms-light.png" width="100%" alt="Stockroom WMS"></picture></a><br>Warehouse stock that stays correct when two people change it at once.
@@ -143,9 +166,11 @@ All seven projects below are tested automatically on each push.
 `C#` `ASP.NET Core` `SQL Server`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-<a href="https://github.com/vovaddk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="images/more-dark.png"><img src="images/more-light.png" width="100%" alt="More on GitHub"></picture></a><br>Telegram bots, a puzzle game, landing pages and developer tools. [See them all](https://github.com/vovaddk?tab=repositories)
+<a href="https://github.com/vovaddk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="images/more-wide-dark.png"><img src="images/more-wide-light.png" width="100%" alt="More on GitHub"></picture></a><br>Telegram bots, a puzzle game, landing pages and developer tools. [See them all](https://github.com/vovaddk?tab=repositories)
 
 `Node.js` `Astro` `Go` `Rust`
 
