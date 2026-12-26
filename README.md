@@ -6,24 +6,77 @@
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-now-dark.svg"><img src="images/icon-now-light.svg" width="44" alt=""></picture><br>**Now: WordPress developer at DROAM**<br>Themes, plugins and Elementor widgets, plus automation with n8n and the Claude API.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-now-dark.svg"><img src="images/icon-now-light.svg" width="44" alt=""></picture><br>**Now: WordPress developer at DROAM**<br>Custom themes, plugins and Elementor widgets in object-oriented PHP, and integrations with external APIs. I raised Lighthouse performance from about 55 to 85 and automated the news pipeline with n8n and the Claude API.
 
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-before-dark.svg"><img src="images/icon-before-light.svg" width="44" alt=""></picture><br>**Before: Global Partner Soft**<br>Corporate sites and WooCommerce stores for clients, 2023 to 2025.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-before-dark.svg"><img src="images/icon-before-light.svg" width="44" alt=""></picture><br>**Before: Global Partner Soft, 2023 to 2025**<br>Corporate sites and WooCommerce stores for clients. I rebuilt existing themes from scratch and worked on SEO and page speed.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-code-dark.svg"><img src="images/icon-code-light.svg" width="44" alt=""></picture><br>**What I write**<br>Mostly PHP and TypeScript, plus C# and Python.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-study-dark.svg"><img src="images/icon-study-light.svg" width="44" alt=""></picture><br>**Studied: Khmelnytskyi National University**<br>Master's degree in Information Systems and Technologies, 2024 to 2026.
 
 </td>
 <td width="50%" valign="top">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-open-dark.svg"><img src="images/icon-open-light.svg" width="44" alt=""></picture><br>**Open to work**<br>Full-stack, WordPress and front-end roles, remote or in Khmelnytskyi, Ukraine.
+
+</td>
+</tr>
+</table>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-stack-dark.svg"><img src="images/h-stack-light.svg" alt="What I work with"></picture></h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-blocks-dark.svg"><img src="images/icon-blocks-light.svg" width="44" alt=""></picture><br>**WordPress and e-commerce**<br>Themes, plugins, blocks, Elementor widgets and online stores.
+
+`PHP` `WordPress` `Gutenberg` `Elementor` `ACF` `WooCommerce`
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-code-dark.svg"><img src="images/icon-code-light.svg" width="44" alt=""></picture><br>**Front end**<br>Fast, accessible interfaces, built responsive from a Figma design.
+
+`TypeScript` `React` `Next.js` `Astro` `Tailwind CSS` `Sass`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-data-dark.svg"><img src="images/icon-data-light.svg" width="44" alt=""></picture><br>**Back end**<br>REST APIs, background jobs and integrations with other systems.
+
+`Node.js` `ASP.NET Core` `Python` `MySQL` `SQL Server` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-flow-dark.svg"><img src="images/icon-flow-light.svg" width="44" alt=""></picture><br>**Automation and AI**<br>Telegram bots, workflows between services and features built on LLMs.
+
+`n8n` `Claude API` `Telegram Bot API` `Webhooks`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-server-dark.svg"><img src="images/icon-server-light.svg" width="44" alt=""></picture><br>**Servers**<br>Hosting, domains, certificates and backups.
+
+`Linux` `Nginx` `Apache` `Cloudflare` `cPanel`
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/icon-term-dark.svg"><img src="images/icon-term-light.svg" width="44" alt=""></picture><br>**Tools**<br>Version control, tests, builds and design files.
+
+`Git` `GitHub Actions` `Docker` `Playwright` `Figma`
 
 </td>
 </tr>
