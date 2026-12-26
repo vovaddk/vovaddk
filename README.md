@@ -1,14 +1,12 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner-light.svg" width="100%" alt="Vova Dudnyk"></picture>
+
 ### Full-stack developer building WordPress plugins, web apps and automation
 
 I'm Vova, from Khmelnytskyi, Ukraine. At DROAM I build custom WordPress themes, plugins and Elementor widgets, and automate work with n8n and the Claude API. Before that I made corporate sites and WooCommerce stores at Global Partner Soft.
 
 I work mostly in PHP and TypeScript, and also write C# and Python.
 
-<p>
-  <a href="https://github.com/vovaddk/leadwire"><img src="images/leadwire.png" width="32%" alt="Leadwire: the list of leads in WordPress with their delivery status"></a>
-  <a href="https://github.com/vovaddk/tabby"><img src="images/tabby.png" width="32%" alt="Tabby: a group's expenses, balances and the payments that settle them"></a>
-  <a href="https://github.com/vovaddk/flightbox"><img src="images/flightbox.png" width="32%" alt="flightbox: a flight timeline with the problems found and charts of the log"></a>
-</p>
+<p><a href="https://github.com/vovaddk/leadwire"><picture><source media="(prefers-color-scheme: dark)" srcset="images/leadwire-dark.png"><img src="images/leadwire-light.png" width="50%" alt="Leadwire: the list of leads in WordPress with their delivery status"></picture></a><a href="https://github.com/vovaddk/n8n-lead-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="images/n8n-lead-triage-dark.png"><img src="images/n8n-lead-triage-light.png" width="50%" alt="n8n-lead-triage: the n8n workflow that sorts leads with Claude"></picture></a><a href="https://github.com/vovaddk/tabby"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tabby-dark.png"><img src="images/tabby-light.png" width="50%" alt="Tabby: a group's expenses and who owes whom"></picture></a><a href="https://github.com/vovaddk/flightbox"><picture><source media="(prefers-color-scheme: dark)" srcset="images/flightbox-dark.png"><img src="images/flightbox-light.png" width="50%" alt="flightbox: a flight timeline with the problems found"></picture></a></p>
 
 ### WordPress and automation
 
