@@ -161,7 +161,7 @@ All thirteen projects below are tested automatically on each push.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vovaddk/skyhush"><picture><source media="(prefers-color-scheme: dark)" srcset="images/skyhush-dark.png"><img src="images/skyhush-light.png" width="100%" alt="skyhush"></picture></a><br>Listens for small drones and raises an alert, trained on synthetic sound so far.
+<a href="https://github.com/vovaddk/skyhush"><picture><source media="(prefers-color-scheme: dark)" srcset="images/skyhush-dark.png"><img src="images/skyhush-light.png" width="100%" alt="skyhush"></picture></a><br>Listens for small drones and raises an alert. Tests on real recordings show its limits.
 
 `Python` `PyTorch` `React`
 
