@@ -84,7 +84,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-projects-dark.svg"><img src="images/h-projects-light.svg" alt="Projects"></picture></h3>
 
-All twenty-six projects below are tested automatically on each push.
+All twenty-nine projects below are tested automatically on each push.
 
 <table>
 <tr>
@@ -250,11 +250,36 @@ All twenty-six projects below are tested automatically on each push.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/vovaddk/hollin"><picture><source media="(prefers-color-scheme: dark)" srcset="images/hollin-dark.png"><img src="images/hollin-light.png" width="100%" alt="Hollin"></picture></a><br>Landing page of an invented bicycle workshop: your measurements become a frame, drawn live in 3D. [Try it](https://vovaddk.github.io/hollin/)
+
+`Next.js` `TypeScript` `Three.js`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/carrageen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/carrageen-dark.png"><img src="images/carrageen-light.png" width="100%" alt="Carrageen"></picture></a><br>Landing page of an invented silk studio: marble a scarf right in the first screen. [Try it](https://vovaddk.github.io/carrageen/)
+
+`TypeScript` `WebGL` `Vite`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/larder"><picture><source media="(prefers-color-scheme: dark)" srcset="images/larder-dark.png"><img src="images/larder-light.png" width="100%" alt="Larder"></picture></a><br>Landing page of an invented battery installer: shows what in a home keeps running in a power cut. [Try it](https://vovaddk.github.io/larder/)
+
+`Next.js` `TypeScript` `SVG`
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/vovaddk/tykho-landing"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tykho-landing-dark.png"><img src="images/tykho-landing-light.png" width="100%" alt="Tykho"></picture></a><br>Demo landing page: lead form, PHP handler, CRM and Meta Pixel, with stand-ins for the last two so far.
 
 `PHP` `JavaScript` `Meta Pixel`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/clearfield"><picture><source media="(prefers-color-scheme: dark)" srcset="images/clearfield-dark.png"><img src="images/clearfield-light.png" width="100%" alt="clearfield"></picture></a><br>Mine clearance records on an invented island. Field teams can work offline.
@@ -262,8 +287,6 @@ All twenty-six projects below are tested automatically on each push.
 `Python` `PostGIS` `React`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/skyhush"><picture><source media="(prefers-color-scheme: dark)" srcset="images/skyhush-dark.png"><img src="images/skyhush-light.png" width="100%" alt="skyhush"></picture></a><br>Listens for small drones and raises an alert. Tests on real recordings show its limits.
@@ -271,6 +294,8 @@ All twenty-six projects below are tested automatically on each push.
 `Python` `PyTorch` `React`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/flightbox"><picture><source media="(prefers-color-scheme: dark)" srcset="images/flightbox-dark.png"><img src="images/flightbox-light.png" width="100%" alt="flightbox"></picture></a><br>Reads drone flight logs and tells the crew what to inspect.
@@ -278,8 +303,6 @@ All twenty-six projects below are tested automatically on each push.
 `Python` `ArduPilot` `PX4`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/battnode"><picture><source media="(prefers-color-scheme: dark)" srcset="images/battnode-dark.png"><img src="images/battnode-light.png" width="100%" alt="battnode"></picture></a><br>Battery monitor for drones, tested in the simulator so far.
@@ -287,6 +310,8 @@ All twenty-six projects below are tested automatically on each push.
 `ESP32` `C++` `Lua`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/stockroom-wms"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stockroom-wms-dark.png"><img src="images/stockroom-wms-light.png" width="100%" alt="Stockroom WMS"></picture></a><br>Warehouse stock that stays correct when two people change it at once.
@@ -294,11 +319,9 @@ All twenty-six projects below are tested automatically on each push.
 `C#` `ASP.NET Core` `SQL Server`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/vovaddk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="images/more-wide-dark.png"><img src="images/more-wide-light.png" width="100%" alt="More on GitHub"></picture></a><br>Telegram bots, a puzzle game, landing pages and developer tools. [See them all](https://github.com/vovaddk?tab=repositories)
+<a href="https://github.com/vovaddk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="images/more-half-dark.png"><img src="images/more-half-light.png" width="100%" alt="More on GitHub"></picture></a><br>Telegram bots, a puzzle game, landing pages and developer tools. [See them all](https://github.com/vovaddk?tab=repositories)
 
 `Node.js` `Astro` `Go` `Rust`
 
