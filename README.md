@@ -84,7 +84,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-projects-dark.svg"><img src="images/h-projects-light.svg" alt="Projects"></picture></h3>
 
-All sixteen projects below are tested automatically on each push.
+All eighteen projects below are tested automatically on each push.
 
 <table>
 <tr>
@@ -109,6 +109,22 @@ All sixteen projects below are tested automatically on each push.
 <a href="https://github.com/vovaddk/duebook"><picture><source media="(prefers-color-scheme: dark)" srcset="images/duebook-dark.png"><img src="images/duebook-light.png" width="100%" alt="Duebook"></picture></a><br>Invoices, payments and customer debt for small businesses.
 
 `Laravel` `React` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/tillbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tillbridge-dark.png"><img src="images/tillbridge-light.png" width="100%" alt="Tillbridge"></picture></a><br>Fiscal receipts for WooCommerce with Checkbox, tested against a stand-in service so far.
+
+`PHP` `WooCommerce` `MySQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/kitroom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kitroom-dark.png"><img src="images/kitroom-light.png" width="100%" alt="Kitroom"></picture></a><br>Equipment and help desk for an IT team, with a history nobody can edit.
+
+`Django` `Vue` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
