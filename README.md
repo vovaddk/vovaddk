@@ -84,7 +84,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-projects-dark.svg"><img src="images/h-projects-light.svg" alt="Projects"></picture></h3>
 
-All twenty-two projects below are tested automatically on each push.
+All twenty-six projects below are tested automatically on each push.
 
 <table>
 <tr>
@@ -100,6 +100,22 @@ All twenty-two projects below are tested automatically on each push.
 <a href="https://github.com/vovaddk/parcelpoint"><picture><source media="(prefers-color-scheme: dark)" srcset="images/parcelpoint-dark.png"><img src="images/parcelpoint-light.png" width="100%" alt="Parcelpoint"></picture></a><br>Nova Poshta delivery for WooCommerce, tested against a stand-in API so far.
 
 `PHP` `WooCommerce` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/crossover"><picture><source media="(prefers-color-scheme: dark)" srcset="images/crossover-dark.png"><img src="images/crossover-light.png" width="100%" alt="Crossover"></picture></a><br>Turns Elementor pages into ordinary blocks and says what did not carry over.
+
+`PHP` `WordPress` `Gutenberg`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/aftercheck"><picture><source media="(prefers-color-scheme: dark)" srcset="images/aftercheck-dark.png"><img src="images/aftercheck-light.png" width="100%" alt="aftercheck"></picture></a><br>Checks a WordPress site before and after an update and tells you when to roll back.
+
+`Python` `Playwright` `WP-CLI`
 
 </td>
 </tr>
@@ -138,25 +154,41 @@ All twenty-two projects below are tested automatically on each push.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vovaddk/quizwright"><picture><source media="(prefers-color-scheme: dark)" srcset="images/quizwright-dark.png"><img src="images/quizwright-light.png" width="100%" alt="quizwright"></picture></a><br>Visual builder for quizzes and forms you can embed on any site.
+<a href="https://github.com/vovaddk/groundwork"><picture><source media="(prefers-color-scheme: dark)" srcset="images/groundwork-dark.png"><img src="images/groundwork-light.png" width="100%" alt="groundwork"></picture></a><br>Sets up a server for several WordPress sites and proves that the backups restore.
 
-`React` `TypeScript` `Web Components`
+`Ansible` `Python` `Linux`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vovaddk/citewell"><picture><source media="(prefers-color-scheme: dark)" srcset="images/citewell-dark.png"><img src="images/citewell-light.png" width="100%" alt="citewell"></picture></a><br>Answers questions about your documents and checks every quote.
+<a href="https://github.com/vovaddk/quizwright"><picture><source media="(prefers-color-scheme: dark)" srcset="images/quizwright-dark.png"><img src="images/quizwright-light.png" width="100%" alt="quizwright"></picture></a><br>Visual builder for quizzes and forms you can embed on any site.
 
-`Python` `FastAPI` `PostgreSQL`
+`React` `TypeScript` `Web Components`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/vovaddk/shopfront-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="images/shopfront-bot-dark.png"><img src="images/shopfront-bot-light.png" width="100%" alt="Shopfront"></picture></a><br>Telegram bot and Mini App for a WooCommerce shop, tried on a stand-in for Telegram so far.
+
+`Python` `React` `WooCommerce`
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/vovaddk/gatepass-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="images/gatepass-bot-dark.png"><img src="images/gatepass-bot-light.png" width="100%" alt="Gatepass"></picture></a><br>Telegram bot that sells access to private channels, tried on a stand-in for Telegram so far.
 
 `Python` `aiogram` `PostgreSQL`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/citewell"><picture><source media="(prefers-color-scheme: dark)" srcset="images/citewell-dark.png"><img src="images/citewell-light.png" width="100%" alt="citewell"></picture></a><br>Answers questions about your documents and checks every quote.
+
+`Python` `FastAPI` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
