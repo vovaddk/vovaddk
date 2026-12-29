@@ -84,7 +84,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-projects-dark.svg"><img src="images/h-projects-light.svg" alt="Projects"></picture></h3>
 
-All twenty-nine projects below are tested automatically on each push.
+All thirty projects below are tested automatically on each push.
 
 <table>
 <tr>
@@ -122,11 +122,20 @@ All twenty-nine projects below are tested automatically on each push.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/vovaddk/sparerow"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sparerow-dark.png"><img src="images/sparerow-light.png" width="100%" alt="sparerow"></picture></a><br>Claude plugin for bulk database changes that can be taken back.
+
+`PHP` `MySQL` `Claude Code`
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/vovaddk/duebook"><picture><source media="(prefers-color-scheme: dark)" srcset="images/duebook-dark.png"><img src="images/duebook-light.png" width="100%" alt="Duebook"></picture></a><br>Invoices, payments and customer debt for small businesses.
 
 `Laravel` `React` `PostgreSQL`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/tillbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tillbridge-dark.png"><img src="images/tillbridge-light.png" width="100%" alt="Tillbridge"></picture></a><br>Fiscal receipts for WooCommerce with Checkbox, tested against a stand-in service so far.
@@ -134,8 +143,6 @@ All twenty-nine projects below are tested automatically on each push.
 `PHP` `WooCommerce` `MySQL`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/kitroom"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kitroom-dark.png"><img src="images/kitroom-light.png" width="100%" alt="Kitroom"></picture></a><br>Equipment and help desk for an IT team, with a history nobody can edit.
@@ -143,6 +150,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Django` `Vue` `PostgreSQL`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/truss"><picture><source media="(prefers-color-scheme: dark)" srcset="images/truss-dark.png"><img src="images/truss-light.png" width="100%" alt="Truss"></picture></a><br>Elementor widgets for products, ACF fields and posts that work with a keyboard.
@@ -150,8 +159,6 @@ All twenty-nine projects below are tested automatically on each push.
 `PHP` `Elementor` `TypeScript`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/groundwork"><picture><source media="(prefers-color-scheme: dark)" srcset="images/groundwork-dark.png"><img src="images/groundwork-light.png" width="100%" alt="groundwork"></picture></a><br>Sets up a server for several WordPress sites and proves that the backups restore.
@@ -159,6 +166,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Ansible` `Python` `Linux`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/quizwright"><picture><source media="(prefers-color-scheme: dark)" srcset="images/quizwright-dark.png"><img src="images/quizwright-light.png" width="100%" alt="quizwright"></picture></a><br>Visual builder for quizzes and forms you can embed on any site.
@@ -166,8 +175,6 @@ All twenty-nine projects below are tested automatically on each push.
 `React` `TypeScript` `Web Components`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/shopfront-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="images/shopfront-bot-dark.png"><img src="images/shopfront-bot-light.png" width="100%" alt="Shopfront"></picture></a><br>Telegram bot and Mini App for a WooCommerce shop, tried on a stand-in for Telegram so far.
@@ -175,6 +182,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Python` `React` `WooCommerce`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/gatepass-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="images/gatepass-bot-dark.png"><img src="images/gatepass-bot-light.png" width="100%" alt="Gatepass"></picture></a><br>Telegram bot that sells access to private channels, tried on a stand-in for Telegram so far.
@@ -182,8 +191,6 @@ All twenty-nine projects below are tested automatically on each push.
 `Python` `aiogram` `PostgreSQL`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/citewell"><picture><source media="(prefers-color-scheme: dark)" srcset="images/citewell-dark.png"><img src="images/citewell-light.png" width="100%" alt="citewell"></picture></a><br>Answers questions about your documents and checks every quote.
@@ -191,6 +198,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Python` `FastAPI` `PostgreSQL`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/n8n-lead-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="images/n8n-lead-triage-dark.png"><img src="images/n8n-lead-triage-light.png" width="100%" alt="n8n-lead-triage"></picture></a><br>Sorts website leads with Claude and drafts a reply for the manager.
@@ -198,8 +207,6 @@ All twenty-nine projects below are tested automatically on each push.
 `n8n` `Claude API` `PostgreSQL`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/tenderwatch"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tenderwatch-dark.png"><img src="images/tenderwatch-light.png" width="100%" alt="tenderwatch"></picture></a><br>Finds public tenders in Prozorro that suit a company and alerts in Telegram, tried on a pretend bot so far.
@@ -207,6 +214,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Go` `PostgreSQL` `Telegram`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/n8n-nodes-nova-poshta"><picture><source media="(prefers-color-scheme: dark)" srcset="images/nova-poshta-dark.png"><img src="images/nova-poshta-light.png" width="100%" alt="n8n Nova Poshta"></picture></a><br>Nova Poshta waybills, labels and tracking in n8n, tested against a stand-in API so far.
@@ -214,8 +223,6 @@ All twenty-nine projects below are tested automatically on each push.
 `n8n` `TypeScript` `Node.js`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/tabby"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tabby-dark.png"><img src="images/tabby-light.png" width="100%" alt="Tabby"></picture></a><br>Splits group expenses, exact to the cent.
@@ -223,6 +230,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Next.js` `TypeScript` `SQLite`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/trellis-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="images/trellis-ui-dark.png"><img src="images/trellis-ui-light.png" width="100%" alt="trellis-ui"></picture></a><br>Accessible React components, no dependencies. [Try it](https://vovaddk.github.io/trellis-ui/)
@@ -230,8 +239,6 @@ All twenty-nine projects below are tested automatically on each push.
 `React` `TypeScript` `Storybook`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/recall"><picture><source media="(prefers-color-scheme: dark)" srcset="images/recall-dark.png"><img src="images/recall-light.png" width="100%" alt="Recall"></picture></a><br>Notes with semantic search that runs in your browser. [Try it](https://vovaddk.github.io/recall/)
@@ -239,6 +246,8 @@ All twenty-nine projects below are tested automatically on each push.
 `React` `TypeScript`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/createx"><picture><source media="(prefers-color-scheme: dark)" srcset="images/createx-dark.png"><img src="images/createx-light.png" width="100%" alt="Createx"></picture></a><br>Ten-page construction company site, coded from a Figma design. [Try it](https://vovaddk.github.io/createx/)
@@ -246,8 +255,6 @@ All twenty-nine projects below are tested automatically on each push.
 `Astro` `TypeScript` `Figma`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/hollin"><picture><source media="(prefers-color-scheme: dark)" srcset="images/hollin-dark.png"><img src="images/hollin-light.png" width="100%" alt="Hollin"></picture></a><br>Landing page of an invented bicycle workshop: your measurements become a frame, drawn live in 3D. [Try it](https://vovaddk.github.io/hollin/)
@@ -255,6 +262,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Next.js` `TypeScript` `Three.js`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/carrageen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/carrageen-dark.png"><img src="images/carrageen-light.png" width="100%" alt="Carrageen"></picture></a><br>Landing page of an invented silk studio: marble a scarf right in the first screen. [Try it](https://vovaddk.github.io/carrageen/)
@@ -262,8 +271,6 @@ All twenty-nine projects below are tested automatically on each push.
 `TypeScript` `WebGL` `Vite`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/larder"><picture><source media="(prefers-color-scheme: dark)" srcset="images/larder-dark.png"><img src="images/larder-light.png" width="100%" alt="Larder"></picture></a><br>Landing page of an invented battery installer: shows what in a home keeps running in a power cut. [Try it](https://vovaddk.github.io/larder/)
@@ -271,6 +278,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Next.js` `TypeScript` `SVG`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/tykho-landing"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tykho-landing-dark.png"><img src="images/tykho-landing-light.png" width="100%" alt="Tykho"></picture></a><br>Demo landing page: lead form, PHP handler, CRM and Meta Pixel, with stand-ins for the last two so far.
@@ -278,8 +287,6 @@ All twenty-nine projects below are tested automatically on each push.
 `PHP` `JavaScript` `Meta Pixel`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/clearfield"><picture><source media="(prefers-color-scheme: dark)" srcset="images/clearfield-dark.png"><img src="images/clearfield-light.png" width="100%" alt="clearfield"></picture></a><br>Mine clearance records on an invented island. Field teams can work offline.
@@ -287,6 +294,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Python` `PostGIS` `React`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/skyhush"><picture><source media="(prefers-color-scheme: dark)" srcset="images/skyhush-dark.png"><img src="images/skyhush-light.png" width="100%" alt="skyhush"></picture></a><br>Listens for small drones and raises an alert. Tests on real recordings show its limits.
@@ -294,8 +303,6 @@ All twenty-nine projects below are tested automatically on each push.
 `Python` `PyTorch` `React`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/flightbox"><picture><source media="(prefers-color-scheme: dark)" srcset="images/flightbox-dark.png"><img src="images/flightbox-light.png" width="100%" alt="flightbox"></picture></a><br>Reads drone flight logs and tells the crew what to inspect.
@@ -303,6 +310,8 @@ All twenty-nine projects below are tested automatically on each push.
 `Python` `ArduPilot` `PX4`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/battnode"><picture><source media="(prefers-color-scheme: dark)" srcset="images/battnode-dark.png"><img src="images/battnode-light.png" width="100%" alt="battnode"></picture></a><br>Battery monitor for drones, tested in the simulator so far.
@@ -310,8 +319,6 @@ All twenty-nine projects below are tested automatically on each push.
 `ESP32` `C++` `Lua`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vovaddk/stockroom-wms"><picture><source media="(prefers-color-scheme: dark)" srcset="images/stockroom-wms-dark.png"><img src="images/stockroom-wms-light.png" width="100%" alt="Stockroom WMS"></picture></a><br>Warehouse stock that stays correct when two people change it at once.
@@ -319,9 +326,11 @@ All twenty-nine projects below are tested automatically on each push.
 `C#` `ASP.NET Core` `SQL Server`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-<a href="https://github.com/vovaddk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="images/more-half-dark.png"><img src="images/more-half-light.png" width="100%" alt="More on GitHub"></picture></a><br>Telegram bots, a puzzle game, landing pages and developer tools. [See them all](https://github.com/vovaddk?tab=repositories)
+<a href="https://github.com/vovaddk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="images/more-wide-dark.png"><img src="images/more-wide-light.png" width="100%" alt="More on GitHub"></picture></a><br>Telegram bots, a puzzle game, landing pages and developer tools. [See them all](https://github.com/vovaddk?tab=repositories)
 
 `Node.js` `Astro` `Go` `Rust`
 
