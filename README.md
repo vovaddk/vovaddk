@@ -84,7 +84,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/h-projects-dark.svg"><img src="images/h-projects-light.svg" alt="Projects"></picture></h3>
 
-All thirty projects below are tested automatically on each push.
+All thirty-four projects below are tested automatically on each push.
 
 <table>
 <tr>
@@ -276,6 +276,38 @@ All thirty projects below are tested automatically on each push.
 <a href="https://github.com/vovaddk/larder"><picture><source media="(prefers-color-scheme: dark)" srcset="images/larder-dark.png"><img src="images/larder-light.png" width="100%" alt="Larder"></picture></a><br>Landing page of an invented battery installer: shows what in a home keeps running in a power cut. [Try it](https://vovaddk.github.io/larder/)
 
 `Next.js` `TypeScript` `SVG`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/tierce"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tierce-dark.png"><img src="images/tierce-light.png" width="100%" alt="Tierce"></picture></a><br>Landing page of an invented bell foundry: touch, tune and ring a bell before it is cast. [Try it](https://vovaddk.github.io/tierce/)
+
+`TypeScript` `Web Audio` `Three.js`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/newel"><picture><source media="(prefers-color-scheme: dark)" srcset="images/newel-dark.png"><img src="images/newel-light.png" width="100%" alt="Newel"></picture></a><br>Landing page of an invented staircase workshop: two measurements show every stair that fits. [Try it](https://vovaddk.github.io/newel/)
+
+`Next.js` `TypeScript` `Three.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/nodus"><picture><source media="(prefers-color-scheme: dark)" srcset="images/nodus-dark.png"><img src="images/nodus-light.png" width="100%" alt="Nodus"></picture></a><br>Landing page of an invented sundial studio: the browser window is a working sundial for your town. [Try it](https://vovaddk.github.io/nodus/)
+
+`TypeScript` `SVG` `GSAP`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vovaddk/tombolo"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tombolo-dark.png"><img src="images/tombolo-light.png" width="100%" alt="Tombolo"></picture></a><br>Landing page of an invented map workshop: coasts in layers of wood, with a real cutting file. [Try it](https://vovaddk.github.io/tombolo/)
+
+`TypeScript` `Three.js` `Vite`
 
 </td>
 </tr>
